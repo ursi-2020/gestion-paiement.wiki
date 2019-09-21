@@ -6,4 +6,4 @@ Gestion Paiement
 
 * En tant que gestion paiement, je souhaite pouvoir conserver un historique des transactions (informations sur l'achat, la date et l'utilisateur) en base de donnée (réussi ou erreur)
 
-* En tant que gestion paiement, je souhaite pouvoir exposer les informations de transaction en JSON via une API qui acceptera/refusera les requêtes GET depuis e-commerce et caisse
+* En tant que gestion paiement, je souhaite pouvoir exposer les informations de transaction en JSON via une API qui acceptera les requêtes GET depuis e-commerce et caisse
